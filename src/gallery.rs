@@ -116,7 +116,7 @@ mod tests {
             &[1],
             "foo",
             "bar",
-            &["e/img.jpg", "e/two.jpg"],
+            &["e/img.jpg", "e/img.jpg", "e/two.jpg"],
         )?;
         assert_eq!(
             vec!["e/two.jpg", "e/img.jpg"],
