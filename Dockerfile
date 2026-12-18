@@ -12,7 +12,7 @@ ADD . .
 RUN cargo auditable build --release
 
 
-FROM node:22-alpine AS build-js
+FROM node:26-alpine AS build-js
 WORKDIR /volume
 ADD package.json package-lock.json ./
 RUN npm ci
